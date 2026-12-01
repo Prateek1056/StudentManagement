@@ -8,4 +8,6 @@ public interface IStudentRepository
     Student?GetById(int Id);
 
     Student Add (Student student);
+
+    bool Update (int id , Student student);
 }

@@ -1,6 +1,6 @@
 namespace StudentManagement.API.DTOs;
 
-public class StudentDto
+public class CreateStudentDto
 {
     public string Name {get ; set ; } = string.Empty;
 

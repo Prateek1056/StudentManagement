@@ -22,4 +22,20 @@ public class StudentRepository : IStudentRepository
         _students.Add(student);
         return student;
     }
+
+    public bool Update(int id , Student student)
+    {
+        var existingStudent = _students.FirstOrDefault(s => s.Id == id);
+
+        if (existingStudent == null)
+            return false;
+
+        existingStudent.Name = student.Name;
+        existingStudent.Email = student.Email;
+        existingStudent.Age = student.Age;
+        existingStudent.Course = student.Course;
+        existingStudent.IsActive = student.IsActive;
+
+        return true;
+    }
 }

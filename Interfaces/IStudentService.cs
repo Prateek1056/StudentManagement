@@ -10,5 +10,7 @@ public interface IStudentService
 
     Student? GetById(int id);
 
-    Student Create(StudentDto dto);
+    Student Create(CreateStudentDto dto);
+
+    bool Update(int id, UpdateStudentDto dto);
 }
